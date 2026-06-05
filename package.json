@@ -1,32 +1,33 @@
 {
-  "name": "parcel-website",
-  "version": "1.0.0",
-  "description": "The parcel website",
-  "main": "index.js",
-  "repository": "git://git@github.com:parcel-bundler/website.git",
-  "author": "Devon Govett <devongovett@gmail.com>",
-  "license": "MIT",
+  "name": "my-project",
+  "version": "0.1.0",
+  "private": true,
   "scripts": {
-    "build": "./build.sh",
-    "dev": "if [ -d \"dist\" ]; then cd dist; serve; else ./build.sh; cd dist; serve; fi;",
-    "clean": "rm -rf dist",
-    "format": "prettier --write 'src/**/*.{md,js,css,json}'",
-    "deploy": "now"
-  },
-  "husky": {
-    "hooks": {
-      "pre-commit": "pretty-quick --staged"
-    }
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint ."
   },
   "dependencies": {
-    "now-client": "5.2.0"
+    "@base-ui/react": "^1.5.0",
+    "@vercel/analytics": "1.6.1",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.16.0",
+    "next": "16.2.6",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "shadcn": "^4.8.0",
+    "tailwind-merge": "^3.3.1",
+    "tw-animate-css": "^1.4.0"
   },
   "devDependencies": {
-    "husky": "^1.1.2",
-    "markdown-styles": "^3.1.10",
-    "now": "^11.2.4",
-    "prettier": "^1.14.3",
-    "pretty-quick": "^1.8.0",
-    "serve": "^11.2.0"
+    "@tailwindcss/postcss": "^4.2.0",
+    "@types/node": "^24",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "postcss": "^8.5",
+    "tailwindcss": "^4.2.0",
+    "typescript": "5.7.3"
   }
 }
